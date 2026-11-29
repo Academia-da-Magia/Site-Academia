@@ -27,6 +27,8 @@ const { slug } = Astro.params as { slug: string };
 const p: Programa = programas[slug];
 const { title, description } = seoFor(slug);
 const breve = !!p.breve;
+// Captação de leads: mostra o conteúdo completo e troca a compra pelo formulário de cadastro.
+const captacao = !!p.captacao;
 
 // Destino das ações de inscrição (checkout pendente → WhatsApp/contato)
 const ctaHref = p.checkout ?? whatsappHref;
@@ -34,7 +36,7 @@ const ctaExt = isExternal(ctaHref) ? { target: '_blank', rel: 'noopener' } : {};
 
 const logo = logoFor(p);
 const heroPh = pv(p.imagem || 'Foto do programa');
-// Enquanto não há foto do programa, usa o retrato do sócio quando a foto pedida é dele (ex.: "Camila Moretti em um encontro")
+// Enquanto não há foto do programa, usa o retrato do sócio quando a foto pedida é dele (ex.: "Joice Ferreira em um encontro")
 const heroSocio = socios.find((s) => heroPh.text.startsWith(s.nome));
 const heroFoto = heroSocio?.foto ?? null;
 const heroIsPerson = !!heroSocio;
@@ -97,8 +99,8 @@ const introVisivel = !!intro && (intro.show || SHOW_PENDING);
 const finalBg = breve && !introVisivel ? 'bg-navy' : 'bg-blue';
 const finalHref = p.finalComece ? '/comece-aqui' : ctaHref;
 // Com página de vendas própria, o botão do topo leva direto para ela.
-const heroDireto = !breve && !!p.checkout;
-const heroHref = breve ? '#final' : heroDireto ? ctaHref : hasOferta ? '#investimento' : '#final';
+const heroDireto = !breve && !captacao && !!p.checkout;
+const heroHref = breve || captacao ? '#final' : heroDireto ? ctaHref : hasOferta ? '#investimento' : '#final';
 
 const dias = p.contador ? Math.max(0, Math.ceil((new Date(p.contador).getTime() - Date.now()) / 86400000)) : 0;
 
@@ -494,8 +496,8 @@ if (slug === 'magic-makers-ao-vivo' && p.contador) {
     <div class="container section-lg stack final">
       <h2 class="h-giant final-t">{finalTitulo}</h2>
       {p.finalTexto && <p class="final-x">{p.finalTexto}</p>}
-      {breve ? (
-        <WaitlistForm slug={slug} programa={p.nome} botao={finalBotao} />
+      {breve || captacao ? (
+        <WaitlistForm slug={slug} programa={p.nome} botao={finalBotao} sobre={captacao ? `as novidades e a próxima edição de ${p.nome}` : undefined} />
       ) : (
         <a href={finalHref} class="btn btn-white final-b" {...(p.finalComece ? { 'data-track': 'cta_comece_aqui', 'data-track-origem': `final_${slug}` } : { 'data-track': 'cta_inscricao_click', 'data-track-slug': slug, ...ctaExt })}>{finalBotao} →</a>
       )}

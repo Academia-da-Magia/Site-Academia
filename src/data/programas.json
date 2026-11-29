@@ -6,9 +6,9 @@
   "seo": "Magic Makers | Torne-se agente de viagens especialista em Orlando",
   "selo": "Mentoria · Turma 2027",
   "titulo": "De apaixonado por Orlando a agente de viagens especialista",
-  "subtitulo": "A formação que já transformou centenas de apaixonados pela Disney em profissionais do turismo agora é uma mentoria completa, com os três sócios da Academia ao seu lado.",
+  "subtitulo": "A formação que já transformou centenas de apaixonados pela Disney em profissionais do turismo agora é uma mentoria completa, criada e conduzida por Joice Ferreira.",
   "botao": "Quero entrar na lista de espera",
-  "imagem": "Turma do Magic Makers em Orlando ou os três sócios juntos",
+  "imagem": "Turma do Magic Makers em Orlando",
   "intro": {
    "titulo": "O que é um Magic Maker",
    "texto": "Magic Maker é o agente de viagens que cria magia. Ele conhece Orlando nos detalhes, entende cada família que atende e transforma um sonho em uma viagem inesquecível. É isso que você vai se tornar."
@@ -47,15 +47,7 @@
   "experts": [
    [
     "Joice Ferreira",
-    "O sonho e o destino"
-   ],
-   [
-    "Camila Moretti",
-    "Os processos e as estratégias"
-   ],
-   [
-    "Paulo Soares",
-    "A gestão, as finanças e a IA"
+    "Fundadora e criadora do Magic Makers"
    ]
   ],
   "prova": "Mais de 700 agentes formados no Magic Makers [CONFIRMAR número atual]",
@@ -78,75 +70,6 @@
   "final": [
    "O seu sonho também pode virar a sua agência",
    "Quero entrar na lista de espera"
-  ]
- },
- "agir": {
-  "checkout": "https://agir.academiadamagia.com.br",
-  "nome": "AGIR",
-  "menu": "Mentorias",
-  "logo": "assets/agir.png",
-  "logoDark": true,
-  "seo": "Mentoria AGIR | Estruture a sua agência de viagens",
-  "selo": "Mentoria · Turmas de até 15 pessoas",
-  "titulo": "Pare de apagar incêndio. Comece a construir uma agência de verdade.",
-  "subtitulo": "Em três meses, você sai do improviso e monta a estrutura que o seu negócio precisa para crescer: processos, estratégias e o que dá resultado na prática.",
-  "botao": "Quero minha vaga no AGIR",
-  "imagem": "Camila Moretti em um encontro com a turma",
-  "paraQuem": [
-   "Donos de agência que vendem, mas sentem que tudo depende deles.",
-   "Agentes que querem transformar o trabalho autônomo em empresa.",
-   "Quem já tentou organizar o negócio sozinho e não conseguiu manter."
-  ],
-  "aprenderTitulo": "O que você vai construir",
-  "aprender": [
-   "Um diagnóstico claro do momento da sua agência.",
-   "Processos de atendimento, venda e pós-venda.",
-   "Estratégias de posicionamento e captação de clientes.",
-   "Rotina de gestão e indicadores para acompanhar o crescimento.",
-   "Um plano de ação para os próximos meses."
-  ],
-  "funciona": [
-   [
-    "Duração",
-    "3 meses de acompanhamento"
-   ],
-   [
-    "Turmas",
-    "Até 15 pessoas, com abertura e fechamento de inscrições"
-   ],
-   [
-    "Formato",
-    "Encontros ao vivo em grupo [A PREENCHER frequência e dia]"
-   ]
-  ],
-  "gradeTitulo": "Grade dos encontros",
-  "grade": "[A PREENCHER]",
-  "experts": [
-   [
-    "Camila Moretti",
-    "Fundadora da Magical Turismo e da Magical Corporate, sócia da Academia da Magia. Se a Joice mostra que você pode, a Camila mostra como."
-   ]
-  ],
-  "depoimentos": "Alunos das turmas anteriores [A PREENCHER]",
-  "investimento": "R$ 2.297 [CONFIRMAR]",
-  "extra": "Quer ir além? Leve a mentoria completa com o upgrade AGIR + IA e aplique inteligência artificial em cada frente que você estruturar. [CONFIRMAR valor e condições]",
-  "faq": [
-   [
-    "Preciso ter agência aberta?",
-    "O AGIR é para quem já vende viagens e quer estruturar o negócio."
-   ],
-   [
-    "Serve para qualquer destino?",
-    "Sim. A estrutura de negócio vale para qualquer nicho."
-   ],
-   [
-    "E se eu perder um encontro?",
-    "[CONFIRMAR se há gravação]"
-   ]
-  ],
-  "final": [
-   "A sua agência merece uma estrutura à altura dos seus sonhos",
-   "Quero minha vaga no AGIR"
   ]
  },
  "mentoria-ia": {
@@ -273,15 +196,13 @@
    [
     "Acesso",
     "1 ano"
+   ],
+   [
+    "Quem ensina",
+    "Time de experts da Academia da Magia"
    ]
   ],
   "grade": "[A PREENCHER]",
-  "experts": [
-   [
-    "Camila Moretti",
-    "Magical Turismo"
-   ]
-  ],
   "depoimentos": "[A PREENCHER]",
   "investimento": "R$ 1.497 [CONFIRMAR]",
   "faq": [
@@ -303,7 +224,7 @@
    ],
    [
     "Quais são os módulos do curso?",
-    "São 14 módulos, da introdução com a Camila ao bônus “Desvendando o App”. A lista completa está na seção “Módulos do curso”, nesta página."
+    "São 14 módulos, da introdução ao bônus “Desvendando o App”. A lista completa está na seção “Módulos do curso”, nesta página."
    ]
   ],
   "final": [
@@ -314,7 +235,7 @@
   "gradeTitulo": "Módulos do curso",
   "modulos": [
    [
-    "Introdução com a Camila",
+    "Introdução",
     ""
    ],
    [
@@ -515,10 +436,6 @@
    [
     "Monica Coscarella",
     "Jornalista e proprietária da revista Orlando Wish"
-   ],
-   [
-    "Camila Moretti",
-    "[CONFIRMAR experts da nova versão]"
    ]
   ],
   "depoimentos": "[A PREENCHER]",
@@ -541,51 +458,6 @@
    "Quem é visto com autoridade, vende com autoridade",
    "Quero criar com método"
   ]
- },
- "moneys": {
-  "nome": "Money’s",
-  "menu": "Especializações",
-  "logo": "assets/moneys.png",
-  "selo": "Especialização · 100% online",
-  "titulo": "Vender bem é metade do caminho. A outra metade é saber para onde vai o dinheiro.",
-  "subtitulo": "Uma gestão financeira sólida para a sua agência crescer de forma sustentável.",
-  "botao": "Quero organizar minhas finanças",
-  "imagem": "Gestão financeira da agência",
-  "paraQuem": [
-   "Donos de agência que faturam, mas não sabem quanto lucram.",
-   "Quem mistura as finanças pessoais e as da empresa.",
-   "Quem quer crescer sem perder o controle."
-  ],
-  "aprender": [
-   "Controle de entradas, saídas e fluxo de caixa.",
-   "Precificação, comissões e margem.",
-   "Ferramentas práticas para o dia a dia financeiro da agência.",
-   "Indicadores para decidir com segurança."
-  ],
-  "funciona": [
-   [
-    "Formato",
-    "Curso online, no seu ritmo"
-   ],
-   [
-    "Acesso",
-    "1 ano [CONFIRMAR]"
-   ]
-  ],
-  "grade": "[A PREENCHER]",
-  "experts": [
-   [
-    "Priscila Vargas",
-    "[A PREENCHER bio]"
-   ]
-  ],
-  "depoimentos": "[A PREENCHER]",
-  "investimento": "R$ 897 [CONFIRMAR]",
-  "final": [
-   "A magia também precisa fechar a conta",
-   "Quero organizar minhas finanças"
-  ],
-  "checkout": "https://pay.hotmart.com/Y104282229O?off=8vpdk8hd"
  },
  "hands-on": {
   "nome": "Hands On",
@@ -641,7 +513,7 @@
   "selo": "Destino · Edição anual",
   "titulo": "Orlando muda todo ano. O seu conhecimento também precisa mudar.",
   "subtitulo": "Novos parques, novas atrações, novas regras. Tudo o que você precisa saber para vender Orlando com segurança e lucro na próxima temporada.",
-  "botao": "Quero garantir minha vaga",
+  "botao": "Quero ser avisado da próxima edição",
   "imagem": "Orlando — novidades da temporada",
   "paraQuem": [
    "Agentes e guias que vendem Orlando e não podem ficar desatualizados."
@@ -657,6 +529,10 @@
     "Encontro ao vivo uma vez por ano"
    ],
    [
+    "Quem ensina",
+    "Time de experts da Academia da Magia"
+   ],
+   [
     "Comunidade",
     "Grupo exclusivo de alunos durante o período do programa"
    ],
@@ -665,19 +541,12 @@
     "[A PREENCHER data da próxima edição]"
    ]
   ],
-  "experts": [
-   [
-    "Camila Moretti",
-    "Fundadora da Magical Turismo"
-   ]
-  ],
   "depoimentos": "[A PREENCHER]",
-  "investimento": "R$ 297 [CONFIRMAR]",
   "final": [
    "Chegue na próxima temporada um passo à frente",
-   "Quero garantir minha vaga"
+   "Quero ser avisado da próxima edição"
   ],
-  "checkout": "https://pay.hotmart.com/D105195062X?off=2z5zk45y"
+  "captacao": true
  },
  "parqueamento": {
   "nome": "Parqueamento",
