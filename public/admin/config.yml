@@ -4,7 +4,7 @@
 
 backend:
   name: github
-  repo: morettiacademia/Site-Academia
+  repo: Academia-da-Magia/Site-Academia
   # Troque para "main" se o site passar a ser publicado a partir da branch main.
   branch: claude/new-session-mul9z7
   commit_messages:

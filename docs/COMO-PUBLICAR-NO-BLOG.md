@@ -9,18 +9,18 @@ O painel (Sveltia CMS) tem os menus em inglês. Os campos do artigo estão em po
 O painel usa uma conta do **GitHub** (gratuita) para saber quem está publicando.
 
 1. **Crie uma conta** em github.com, se ainda não tiver.
-2. **Peça acesso ao responsável pelo site.** Ele convida sua conta no repositório `morettiacademia/Site-Academia` (**Settings → Collaborators → Add people**, permissão **Write**). Aceite o convite que chega por e-mail.
+2. **Peça acesso ao responsável pelo site.** Ele convida sua conta no repositório `Academia-da-Magia/Site-Academia` (**Settings → Collaborators → Add people**, permissão **Write**). Aceite o convite que chega por e-mail.
 3. **Crie a sua chave de acesso.** No GitHub, clique na sua foto e vá em **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**:
    - **Token name:** `Painel do blog`
    - **Expiration:** 1 ano (ou o prazo que preferir)
-   - **Resource owner:** `morettiacademia`
+   - **Resource owner:** `Academia-da-Magia`
    - **Repository access:** *Only select repositories* → `Site-Academia`
    - **Permissions → Repository permissions → Contents:** *Read and write*
 
    Clique em **Generate token** e copie a chave (começa com `github_pat_`). Ela só aparece uma vez.
 4. Acesse **academiadamagia.com.br/admin**, clique em **Sign In Using Access Token**, cole a chave e entre. O navegador guarda o login para as próximas vezes.
 
-> Se a opção "morettiacademia" não aparecer em *Resource owner*, um dono da organização precisa liberar os tokens em **github.com/morettiacademia → Settings → Personal access tokens**. Outra saída é usar um token "classic" com o escopo `repo`.
+> Se a opção "Academia-da-Magia" não aparecer em *Resource owner*, um dono da organização precisa liberar os tokens em **github.com/organizations/Academia-da-Magia/settings → Personal access tokens**. Outra saída é usar um token "classic" com o escopo `repo`.
 
 ## Escrever e publicar
 
