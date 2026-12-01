@@ -1,5 +1,7 @@
 # Publicar o site (GitHub Pages + domínio na GoDaddy)
 
+> **Em migração:** o site está passando para o Cloudflare Pages, com o repositório privado. Siga `PUBLICAR-NO-CLOUDFLARE.md`. Este guia vale até a troca do domínio.
+
 O site fica hospedado de graça no **GitHub Pages**. A cada mudança no repositório, inclusive quando o marketing publica um artigo pelo painel do blog, o GitHub gera e publica o site sozinho em 2 a 4 minutos. O domínio continua registrado na GoDaddy; só muda para onde ele aponta.
 
 ## 1. Ligar o GitHub Pages (uma vez)

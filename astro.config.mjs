@@ -6,6 +6,11 @@ import sitemap from '@astrojs/sitemap';
 const SITE = process.env.SITE_URL || 'https://academiadamagia.com.br';
 
 export default defineConfig({
+  // Programas retirados do site: links antigos levam ao Comece aqui.
+  redirects: {
+    '/agir': '/comece-aqui',
+    '/moneys': '/comece-aqui',
+  },
   site: SITE,
   trailingSlash: 'never',
   build: {

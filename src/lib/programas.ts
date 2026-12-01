@@ -5,7 +5,7 @@ import type { ImageMetadata } from 'astro';
 export type Programa = {
   nome: string;
   menu: 'Mentorias' | 'Especializações' | 'Destinos' | 'Ferramentas' | 'Comunidade' | 'Imersões';
-  seo?: string; logo?: string; logoDark?: boolean; breve?: boolean; novo?: boolean; hub?: boolean;
+  seo?: string; logo?: string; logoDark?: boolean; breve?: boolean; captacao?: boolean; novo?: boolean; hub?: boolean;
   selo: string; titulo: string; subtitulo: string; botao: string; imagem?: string;
   contador?: string;
   intro?: { titulo: string; texto: string };

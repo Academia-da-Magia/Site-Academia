@@ -60,7 +60,6 @@ export const nav: NavEntry[] = [
           { label: 'Guiamento Virtual', href: P('guiamento-virtual') },
           { label: 'Guias de Orlando', href: P('guias-de-orlando') },
           { label: 'Creations', href: P('creations') },
-          { label: 'Money’s', href: P('moneys') },
           { label: 'Hands On', href: P('hands-on') },
         ] },
         { title: 'Destinos', sub: 'Conhecimento de produto para vender com segurança', items: [
@@ -90,7 +89,6 @@ export const nav: NavEntry[] = [
       cols: [
         { title: 'Nossas mentorias', sub: 'Turmas com vagas limitadas', wide: true, items: [
           { label: 'Magic Makers', href: P('magic-makers'), tag: 'Turma 2027' },
-          { label: 'AGIR', href: P('agir'), tag: 'Turmas de até 15 pessoas' },
           { label: 'Mentoria de IA', href: P('mentoria-ia'), tag: 'Turmas de até 15 pessoas' },
           { label: 'Excelência', href: P('excelencia'), tag: 'Em breve · 2027' },
         ] },
@@ -149,7 +147,6 @@ export const nav: NavEntry[] = [
 export const footerCols: { title: string; links: NavItem[] }[] = [
   { title: 'Mentorias', links: [
     { label: 'Magic Makers', href: P('magic-makers') },
-    { label: 'AGIR', href: P('agir') },
     { label: 'Mentoria de IA', href: P('mentoria-ia') },
     { label: 'Excelência', href: P('excelencia') },
   ] },

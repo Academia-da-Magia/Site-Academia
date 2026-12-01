@@ -5,8 +5,9 @@
  */
 import { FORM_ACTION } from '../lib/site';
 import FormExtras from './FormExtras.astro';
-interface Props { slug: string; programa: string; botao: string }
-const { slug, programa, botao } = Astro.props;
+interface Props { slug: string; programa: string; botao: string; sobre?: string }
+// `sobre`: do que a pessoa aceita receber notícias (padrão: o lançamento do programa).
+const { slug, programa, botao, sobre = `o lançamento de ${programa}` } = Astro.props;
 const name = `lista-de-espera`;
 ---
 <form class="wl" name={name} method="POST" action={FORM_ACTION} data-waitlist={slug}>
@@ -30,7 +31,7 @@ const name = `lista-de-espera`;
   </div>
   <label class="check">
     <input type="checkbox" name="consentimento" value="sim" required />
-    <span>Aceito receber comunicações da Academia da Magia sobre o lançamento de {programa}, conforme a <a href="/privacidade">Política de Privacidade</a>. Posso cancelar quando quiser.</span>
+    <span>Aceito receber comunicações da Academia da Magia sobre {sobre}, conforme a <a href="/privacidade">Política de Privacidade</a>. Posso cancelar quando quiser.</span>
   </label>
   <button type="submit" class="btn btn-white">{botao} →</button>
 </form>

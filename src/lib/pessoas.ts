@@ -1,4 +1,3 @@
-import camila from '../assets/socios/camila-moretti.jpg';
 import joice from '../assets/socios/joice-ferreira.jpg';
 import paulo from '../assets/socios/paulo-soares.jpg';
 import type { ImageMetadata } from 'astro';
@@ -6,11 +5,6 @@ import type { ImageMetadata } from 'astro';
 export type Socio = { nome: string; slug: string; foto: ImageMetadata; area: string; bio: string };
 
 export const socios: Socio[] = [
-  {
-    nome: 'Camila Moretti', slug: 'camila-moretti', foto: camila,
-    area: 'Mentoria, vendas e transformação de negócios',
-    bio: 'Especialista em vendas, processos e desenvolvimento de agências de viagens, atua na transformação de profissionais do turismo em empresários mais estratégicos e preparados para crescer.',
-  },
   {
     nome: 'Joice Ferreira', slug: 'joice-ferreira', foto: joice,
     area: 'Turismo, experiência e excelência',
